@@ -9,7 +9,7 @@ Este módulo ha sido diseñado para ser fácil de usar y extender, ¡y está com
 Para instalar este módulo en tu proyecto de Go, ejecuta el siguiente comando en tu terminal:
 
 ```bash
-go get github.com/alexroel/gosaludos
+go get -u github.com/alexroel/gosaludos@latest
 ```
 
 Asegúrate de importar el paquete en tu código:
@@ -27,7 +27,6 @@ package main
 
 import (
 	"fmt"
-	"log"
 
 	"github.com/alexroel/gosaludos"
 )
